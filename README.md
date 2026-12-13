@@ -1,55 +1,57 @@
 <h2 align="center">Hi 👋, I'm <a href="https://www.linkedin.com/in/jaganathms">Jaganath M S</a></h2>
-<h3 align="center">Passionate Web Developer</h3>
+<h3 align="center">Frontend, Full-Stack & Mobile Software Engineer</h3>
 
-- #### 👨‍💻 Check my portfolio : [Portfolio](https://jaganath-portfolio.netlify.app)
-- #### 🌱 Currently learning : React JS
-- #### 💬 Ask me about : React JS, Redux, Node JS, Mongo DB, SQL, Java
-- #### 📫 To Reach me in mail : [Mail](mailto:jagan.msjc@gmail.com)
+- 👨‍💻 **Portfolio:** [jaganath-portfolio.netlify.app](https://jaganath-portfolio.netlify.app)
+- 🔭 **Currently building:** [Money Analysis](https://moneyanalysis.in) (cross-platform finance tracker) & **Dinam** (offline-first Android routine app)
+- 📦 **Open Source:** Maintainer of [`calendar-simple`](https://www.npmjs.com/package/calendar-simple) (React) & [`calendar-simple-native`](https://www.npmjs.com/package/calendar-simple-native) (React Native)
+- 💬 **Ask me about:** React, React Native, TypeScript, Redux Toolkit, NestJS, Node.js, PostgreSQL, MongoDB, Kotlin
+- 📫 **Reach me at:** [jagan.msjc@gmail.com](mailto:jagan.msjc@gmail.com)
 
-<hr/>
+---
 
-### Tech Stack:
-![React JS](https://img.shields.io/badge/React_JS-61DAFB?style=for-the-badge&logo=react&logoColor=000000)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=ffffff)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=ffffff)
-![Node JS](https://img.shields.io/badge/Node_JS-339933?style=for-the-badge&logo=node.js&logoColor=ffffff)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=ffffff)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=ffffff)
-![Appian](https://img.shields.io/badge/Appian-2322F0?style=for-the-badge&logo=appian&logoColor=ffffff)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=ffffff)
-![Github](https://img.shields.io/badge/Github-181717?style=for-the-badge&logo=github&logoColor=ffffff)
+### 🚀 Featured Projects & Open Source
 
-### Languages:
-![Java](https://img.shields.io/badge/Java-5382a1?style=for-the-badge&logo=java&logoColor=ffffff)
-![Java Script](https://img.shields.io/badge/Java_Script-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000)
-![Type Script](https://img.shields.io/badge/Type_Script-1976D2?style=for-the-badge&logo=typescript&logoColor=ffffff)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=000000)
+| Project | Description | Stats / Stack |
+| :--- | :--- | :--- |
+| **[calendar-simple](https://www.npmjs.com/package/calendar-simple)** | Lightweight, customizable calendar component for React with drag-and-drop resizing & RFC 5545 recurring events. | [![npm version](https://img.shields.io/npm/v/calendar-simple?style=flat-square&logo=npm&color=CB3837)](https://www.npmjs.com/package/calendar-simple) [![npm downloads](https://img.shields.io/npm/dm/calendar-simple?style=flat-square&color=1976D2)](https://www.npmjs.com/package/calendar-simple) |
+| **[calendar-simple-native](https://www.npmjs.com/package/calendar-simple-native)** | Mobile-first calendar library for React Native with pinch-to-zoom, haptic feedback & schedule views. | [![npm version](https://img.shields.io/npm/v/calendar-simple-native?style=flat-square&logo=npm&color=CB3837)](https://www.npmjs.com/package/calendar-simple-native) [![npm downloads](https://img.shields.io/npm/dm/calendar-simple-native?style=flat-square&color=1976D2)](https://www.npmjs.com/package/calendar-simple-native) |
+| **[Money Analysis](https://moneyanalysis.in)** | Cross-platform web and mobile application for tracking personal expenses and income. | React, React Native, NestJS, MongoDB |
+| **Dinam** | Private, offline-first daily routine and habit-tracking Android companion app with home-screen widgets. | Kotlin, Android |
 
-### Database:
-![My SQL](https://img.shields.io/badge/My_SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=ffffff)
-![Mongo DB](https://img.shields.io/badge/Mongo_DB-47A248?style=for-the-badge&logo=mongodb&logoColor=ffffff)
-![PHP My Admin](https://img.shields.io/badge/PHP_My_Admin-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=ffffff)
+---
 
-### 🤝 Connect Me:
+### 🛠️ Core Tech Stack
+
+**Frontend & Mobile**  
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=ffffff)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=000000)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=ffffff)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=ffffff)
+
+**Backend & Databases**  
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=ffffff)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=ffffff)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=ffffff)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=ffffff)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=ffffff)
+
+---
+
+### 🤝 Connect with Me
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=ffffff)](https://www.linkedin.com/in/jaganathms)
-[![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=ffffff)](mailto:jagan.msjc@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=ffffff)](mailto:jagan.msjc@gmail.com)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=ffffff)](https://t.me/MSJ_J)
 
-<hr/>
+---
 
-<div style="display:flex; justify-content:center; gap:2rem; flex-wrap:wrap;">
-  <img alt="Other Details" src="https://github-readme-streak-stats.herokuapp.com/?user=Jaganath-MSJ&theme=dark" />
-  <img height="195px" alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs?username=Jaganath-MSJ&show_icons=true&theme=dark&locale=en" />
-  <img alt="Github Stats" src="https://github-readme-stats.vercel.app/api?username=Jaganath-MSJ&show_icons=true&theme=dark&locale=en&hide=contribs,issues" />
-</div>
+### 📊 GitHub Stats
 
-<!--
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img height="180px" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Jaganath-MSJ&show_icons=true&theme=dark&locale=en&hide=contribs,issues" />
+  <img height="180px" alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs?username=Jaganath-MSJ&layout=compact&theme=dark&locale=en" />
+</p>
+<p align="center">
+  <img alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=Jaganath-MSJ&theme=dark" />
+</p>
